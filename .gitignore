@@ -1,0 +1,20 @@
+# Ambiente Python
+.venv/
+venv/
+
+# Cache e arquivos temporários
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Configurações e segredos
+.env
+.env.*
+
+# Dados originais e processados
+data/raw/*.csv
+data/processed/*
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
